@@ -4,7 +4,7 @@ const Button = (props) => {
   function handleClick() {
     const updatedToto = props.todo.map((ele) => {
       if (ele.id === props.config) {
-         ele={ ...ele, completed: true }
+        return { ...ele, completed: true }
       }
       return ele;
     }
