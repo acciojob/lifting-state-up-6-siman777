@@ -21,11 +21,11 @@ const App = () => {
     <div>
       <ul>
         <li>Learn react</li>
-        {todo[0].completed === true && <Button config={0} todo={todo} SetTodo={SetTodo} />}
+        {todo[0].completed === false && <Button config={0} todo={todo} SetTodo={SetTodo} />}
         <li>build react</li>
-        {todo[1].completed === true && <Button config={1} todo={todo} SetTodo={SetTodo} />}
+        {todo[1].completed === false && <Button config={1} todo={todo} SetTodo={SetTodo} />}
         <li>deploy react</li>
-        {todo[2].completed === true && <Button config={2} todo={todo} SetTodo={SetTodo} />}
+        {todo[2].completed === false && <Button config={2} todo={todo} SetTodo={SetTodo} />}
       </ul>
     </div>
   )

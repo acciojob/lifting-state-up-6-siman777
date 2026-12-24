@@ -4,13 +4,13 @@ const Button = (props) => {
   function handleClick() {
     const updatedToto = props.todo.map((ele) => {
       if (ele.id === props.config) {
-        return { ...obj, completed: true }
+         ele={ ...ele, completed: true }
       }
-      return todo;
+      return ele;
     }
     )
 
-    SetTodo(updatedToto);
+    props.SetTodo(updatedToto);
   }
   return (
     <div>
